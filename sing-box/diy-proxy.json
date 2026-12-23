@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": ["www.browserleaks.com"],
+      "domain_suffix": [
+        "browserleaks.com"
+      ]
+    }
+  ]
+}
