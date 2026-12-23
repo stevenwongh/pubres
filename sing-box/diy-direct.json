@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": ["home.xnet.cloudns.ch"],
+      "domain_suffix": [
+        "lxi.be",
+        "cloudns.ch",
+        "afraid.org",
+        "cloudns.be",
+        "hx.cloud-ip.biz",
+        "ihx.us.kg",
+        "dns-dynamic.net",
+        "dpdns.org",
+        "uk.to",
+        "us.to"
+      ]
+    }
+  ]
+}
